@@ -73,6 +73,9 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[SIDHA](https://github.com/developer-rpai/sidha)** [![GitHub stars](https://img.shields.io/github/stars/developer-rpai/sidha?style=social&color=white)](https://github.com/developer-rpai/sidha/stargazers)  
   Open data architecture for hidradenitis suppurativa research: EHR ingestion, computable phenotypes, and diagnostic-delay analytics on OMOP CDM and FHIR R4.
 
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** [![GitHub stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=social&color=white)](https://github.com/healthvietnam/healthvietnam.com/stargazers)  
+  Open 15-language health reference directory (CC BY 4.0) with 41 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, PREVENT™ 2024), 5 `SKILL.md` agent skills, and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`).
+
 ### Additional Open-Source Options
 - **Quality Measure Engines**: Community implementations of clinical quality measure calculation (e.g., eCQM / CQL-based engines) that support population health reporting.
 - **Risk Stratification Libraries**: Open-source machine learning and statistical packages adapted for healthcare risk scoring.
